@@ -1,0 +1,61 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.App {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  width: 300px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+button {
+  border: none;
+  padding: 10px 18px;
+  margin: 8px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.increment {
+  background: #00c853;
+  color: white;
+}
+
+.increment:hover {
+  background: #00a844;
+}
+
+.decrement {
+  background: #ff1744;
+  color: white;
+}
+
+.decrement:hover {
+  background: #d50000;
+}
